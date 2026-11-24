@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (rebound/5.2.2.tar.gz) = 29bed8b855165c6e0fc4ac846bb05db019fb97baf4b4ebc8793ebde83ac709d0
-SHA512 (rebound/5.2.2.tar.gz) = 939f45ad1b08e8d74b05d5a50ec0d49c80ec28b76138894ad38c7789c4dab9501947e8cb0b5a65041396b545179ce411e901cdbe977d675ccf37233061b9df2a
-Size (rebound/5.2.2.tar.gz) = 6110837 bytes
+BLAKE2s (rebound/5.2.3.tar.gz) = bd73ae15551984b1a7bfe756faf183632b1bc7a7476aad6fcfec61023a1f72bd
+SHA512 (rebound/5.2.3.tar.gz) = c18331c20062bad2f83b6e25b1f493004cd67426a627463a56cf222ab69ca76988992cc9e6207dbdfc1a47a5267f275db562fcce04995cb720c102e9e768cc3e
+Size (rebound/5.2.3.tar.gz) = 6244306 bytes
