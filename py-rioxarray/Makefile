@@ -1,6 +1,6 @@
 # $NetBSD$
 
-DISTNAME=	rioxarray-0.25.0
+DISTNAME=	rioxarray-0.25.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	geography python
 MASTER_SITES=	${MASTER_SITE_PYPI:=r/rioxarray/}
