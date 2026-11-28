@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (imageio_ffmpeg-0.8.0.tar.gz) = 6266388bdc6b80e5d141811d9a04eac326fe808795b07413c760c465581a2341
-SHA512 (imageio_ffmpeg-0.8.0.tar.gz) = beb5d451f6a4afa86289fed5ce2face80d13c2b9e6dbdbabbc2c4133985c3718aecb7a40311b12c182559d0bf3cd8e48156e4154568ddb71527219779e2b3c7e
-Size (imageio_ffmpeg-0.8.0.tar.gz) = 26957 bytes
+BLAKE2s (imageio_ffmpeg-0.8.1.tar.gz) = 6e3d12fd6b768a86bd00a75e627a4a96f46a94f6f083da8b06587b4ca8f01a6e
+SHA512 (imageio_ffmpeg-0.8.1.tar.gz) = b6366bca3343e274a316f2f3c4a82b905d57f860855dad8c6ce154e75617169d0a6850410aa2d6d35bda76f1af05973eb2c3c2639ed443204e12fa1bc5432b9e
+Size (imageio_ffmpeg-0.8.1.tar.gz) = 27375 bytes
