@@ -1,6 +1,6 @@
 # $NetBSD$
 
-DISTNAME=	imageio_ffmpeg-0.8.0
+DISTNAME=	imageio_ffmpeg-0.8.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	multimedia python
 MASTER_SITES=	${MASTER_SITE_PYPI:=i/imageio_ffmpeg/}
