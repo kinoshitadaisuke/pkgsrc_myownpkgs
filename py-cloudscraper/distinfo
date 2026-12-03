@@ -1,0 +1,5 @@
+$NetBSD$
+
+BLAKE2s (cloudscraper-1.2.71.tar.gz) = 0b5d79e2c627fbd54e62172536a8501f3a9f3d6fcec9e6f2078ac3f18fac63c6
+SHA512 (cloudscraper-1.2.71.tar.gz) = e87f068371a4f9179267a5f0871ecfa5a425772d78bf02c2f8ad2800efe43f6bc75abf129dbf78a7cc8c41989c9651d8d84c3d27851e32541b15d729891b70dc
+Size (cloudscraper-1.2.71.tar.gz) = 93261 bytes
