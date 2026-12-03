@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (astroquery-0.4.12.dev11095.tar.gz) = 10e090d1cf807164818831184d3b7aff585958e9dfdcd3217deac83ee141d664
-SHA512 (astroquery-0.4.12.dev11095.tar.gz) = 3f4cbef291668ed1f1dbabe4e5e0b00a59f133815736b72df6df501cf35a0ca5f6b1fa00584845b863ffc7cf6fc6ff89b8d31a2dcf792c14984f8b7c1ce653af
-Size (astroquery-0.4.12.dev11095.tar.gz) = 15634412 bytes
+BLAKE2s (astroquery-0.4.12.tar.gz) = bfef573715e860a48f7b93432f947f6c7f1914e6d86e89c63e4f2f6d6aa6f9e6
+SHA512 (astroquery-0.4.12.tar.gz) = beb178778cb2902ba97615f9c1a1f5726ccff0be81433e1bc0eec521befe0799c37419c96d6aa76e17b20594e54512e5f667805fa2777b6886f79b42d25c0272
+Size (astroquery-0.4.12.tar.gz) = 15565845 bytes
