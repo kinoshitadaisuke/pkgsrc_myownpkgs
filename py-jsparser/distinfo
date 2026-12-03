@@ -1,0 +1,5 @@
+$NetBSD$
+
+BLAKE2s (jsparser-2.7.3.tar.gz) = 8b6f0e8f4582a0b5c958aadb796d2a8aa1919ab8a423e6dceebfd90b4ae90f33
+SHA512 (jsparser-2.7.3.tar.gz) = d2b1e805ffe24a51f0210f01b592940bfac73b45e5ad1cf12f25673125cdfa5433969646107064ba5efbf9ec7c21c5d87edaeff757824015fc05e25898de8d52
+Size (jsparser-2.7.3.tar.gz) = 24525 bytes
