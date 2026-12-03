@@ -1,0 +1,17 @@
+@comment $NetBSD$
+${PYSITELIB}/${WHEEL_INFODIR}/METADATA
+${PYSITELIB}/${WHEEL_INFODIR}/RECORD
+${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
+${PYSITELIB}/${WHEEL_INFODIR}/top_level.txt
+${PYSITELIB}/jsparser/__init__.py
+${PYSITELIB}/jsparser/__init__.pyc
+${PYSITELIB}/jsparser/__init__.pyo
+${PYSITELIB}/jsparser/jsparserdata.py
+${PYSITELIB}/jsparser/jsparserdata.pyc
+${PYSITELIB}/jsparser/jsparserdata.pyo
+${PYSITELIB}/jsparser/parser.py
+${PYSITELIB}/jsparser/parser.pyc
+${PYSITELIB}/jsparser/parser.pyo
+${PYSITELIB}/jsparser/std_nodes.py
+${PYSITELIB}/jsparser/std_nodes.pyc
+${PYSITELIB}/jsparser/std_nodes.pyo
