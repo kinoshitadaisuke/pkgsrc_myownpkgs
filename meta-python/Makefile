@@ -27,6 +27,7 @@ DEPENDS+=	${PYPKGPREFIX}-hatch>=0:../../pkgsrc_myownpkgs/py-hatch
 DEPENDS+=	${PYPKGPREFIX}-instagrapi>=0:../../pkgsrc_myownpkgs/py-instagrapi
 DEPENDS+=	${PYPKGPREFIX}-openai>=0:../../pkgsrc_myownpkgs/py-openai
 DEPENDS+=	${PYPKGPREFIX}-moviepy>=0:../../pkgsrc_myownpkgs/py-moviepy
+DEPENDS+=	${PYPKGPREFIX}-cloucscraper>=0:../../pkgsrc_myownpkgs/py-cloudscraper
 
 # databases
 DEPENDS+=	${PYPKGPREFIX}-duckdb>=0:../../databases/py-duckdb
