@@ -118,6 +118,7 @@ DEPENDS+=	yt-dlp>=0:../../net/yt-dlp
 DEPENDS+=	coreutils>=0:../../sysutils/coreutils
 DEPENDS+=	estd>=0:../../sysutils/estd
 DEPENDS+=	gkrellm>=0:../../sysutils/gkrellm
+DEPENDS+=	lsof>=0:../../sysutils/lsof
 DEPENDS+=	memtester>=0:../../sysutils/memtester
 .if ${MACHINE_ARCH} == "i386" || ${MACHINE_ARCH} == "x86_64"
 DEPENDS+=	memtestplus>=0:../../sysutils/memtestplus
