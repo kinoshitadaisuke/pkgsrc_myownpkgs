@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (openai-3.43.0.tar.gz) = 2be6c865182cbfaeffbeff90bb3c9f1f5fff5ba1cb54c61eedeb6161014637ee
-SHA512 (openai-3.43.0.tar.gz) = a9d01acdc3ce367f6265135a8e733645085370bc5c7fcdb7103aa905c12835fdab080a89aa226ecadadcc511493b001a10c3bed91a5ebf74c7cd1821754cf51f
-Size (openai-3.43.0.tar.gz) = 2375647 bytes
+BLAKE2s (openai-3.44.0.tar.gz) = 5c5a49e3ae84fd58ad06baa790302598b9a1605a07fa8baaceadd7292fb46411
+SHA512 (openai-3.44.0.tar.gz) = 3c7d498c8b84390eb4cf6b6f9a4626d309ed9b6960b51c39b047974871c2b28b3e1495a0563075372b1afef8e47030becf4cc9fb77151ca6fab581c9cc45c6f6
+Size (openai-3.44.0.tar.gz) = 2384276 bytes
