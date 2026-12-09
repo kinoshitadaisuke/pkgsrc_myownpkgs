@@ -1,6 +1,6 @@
 # $NetBSD$
 
-DISTNAME=	mlflow-3.17.2
+DISTNAME=	mlflow-3.18.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=m/mlflow/}
@@ -26,7 +26,7 @@ DEPENDS+=	${PYPKGPREFIX}-cloudpickle>=0:../../converters/py-cloudpickle
 DEPENDS+=	${PYPKGPREFIX}-cryptography>=0:../../security/py-cryptography
 DEPENDS+=	${PYPKGPREFIX}-databricks-sdk>=0:../../pkgsrc_myownpkgs/py-databricks-sdk
 DEPENDS+=	${PYPKGPREFIX}-docker>=4.0.0:../../wip/py-docker
-DEPENDS+=	${PYPKGPREFIX}-fastapi>=0:../../wip/py-fastapi
+DEPENDS+=	${PYPKGPREFIX}-fastapi>=0:../../pkgsrc_myownpkgs/py-fastapi
 DEPENDS+=	${PYPKGPREFIX}-gitpython>=3.1.9:../../devel/py-gitpython
 DEPENDS+=	${PYPKGPREFIX}-graphene>=0:../../wip/py-graphene
 DEPENDS+=	${PYPKGPREFIX}-gunicorn>=0:../../www/py-gunicorn
