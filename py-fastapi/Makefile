@@ -17,9 +17,9 @@ DEPENDS+=	${PYPKGPREFIX}-pydantic>=2.9.0:../../devel/py-pydantic
 DEPENDS+=	${PYPKGPREFIX}-typing-extensions>=4.8.0:../../devel/py-typing-extensions
 DEPENDS+=	${PYPKGPREFIX}-typing-inspection>=0.4.2:../../devel/py-typing-inspection
 DEPENDS+=	${PYPKGPREFIX}-annotated-doc>=0.0.2:../../textproc/py-annotated-doc
-DEPENDS+=	${PYPKGPREFIX}-opentelemetry-api>=1.44.0:../../devel/py-opentelemetry-api
+DEPENDS+=	${PYPKGPREFIX}-opentelemetry-api>=1.44.0:../../pkgsrc_myownpkgs/py-opentelemetry-api
 # enable 'standard' dependencies
-DEPENDS+=	${PYPKGPREFIX}-opentelemetry-sdk>=1.44.0:../../devel/py-opentelemetry-sdk
+DEPENDS+=	${PYPKGPREFIX}-opentelemetry-sdk>=1.44.0:../../pkgsrc_myownpkgs/py-opentelemetry-sdk
 # currently unpackaged:
 # "opentelemetry-exporter-otlp-proto-http>=1.44.0",
 # "fastapi-cli[standard] >=0.0.32",
