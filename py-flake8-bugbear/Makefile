@@ -1,6 +1,6 @@
 # $NetBSD$
 
-DISTNAME=	flake8_bugbear-26.10.27
+DISTNAME=	flake8_bugbear-26.11.9
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=f/flake8-bugbear/}
