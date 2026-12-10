@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (mip-1.17.6.tar.gz) = dd2188bcd87e063e3da7f6ef71ebd566e675cb76b7fad391b5fb7d99df33c8ae
-SHA512 (mip-1.17.6.tar.gz) = 93c1d50215fa401e903b0326a8bd3acfbec90d03b491b1c337edcf902e6a63124b4031ce6c906ab907db78397eb2a89c9d37d23d5bd182d210eaf055f12add45
-Size (mip-1.17.6.tar.gz) = 9443716 bytes
+BLAKE2s (mip-2.0.0.tar.gz) = 73ce5debf4c397ddb87da15b9e27750636b8be9e9ce7571e087482bfcc8bf7e5
+SHA512 (mip-2.0.0.tar.gz) = f9a75f831dd5caf0174d0a7ff3825f7f50834f83d1290118fca62d2c5cedbe0a3317f1b72b29cecc04a25fdc66c3c9b3e864d0b4d0e1a6f92dfc6ee4038adcd5
+Size (mip-2.0.0.tar.gz) = 9485903 bytes
