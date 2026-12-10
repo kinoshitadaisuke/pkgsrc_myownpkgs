@@ -1116,6 +1116,12 @@ ${PYSITELIB}/algoliasearch/composition/models/facet_stats.pyo
 ${PYSITELIB}/algoliasearch/composition/models/feed_injection.py
 ${PYSITELIB}/algoliasearch/composition/models/feed_injection.pyc
 ${PYSITELIB}/algoliasearch/composition/models/feed_injection.pyo
+${PYSITELIB}/algoliasearch/composition/models/feed_params.py
+${PYSITELIB}/algoliasearch/composition/models/feed_params.pyc
+${PYSITELIB}/algoliasearch/composition/models/feed_params.pyo
+${PYSITELIB}/algoliasearch/composition/models/feed_request.py
+${PYSITELIB}/algoliasearch/composition/models/feed_request.pyc
+${PYSITELIB}/algoliasearch/composition/models/feed_request.pyo
 ${PYSITELIB}/algoliasearch/composition/models/get_task_response.py
 ${PYSITELIB}/algoliasearch/composition/models/get_task_response.pyc
 ${PYSITELIB}/algoliasearch/composition/models/get_task_response.pyo
