@@ -279,6 +279,9 @@ ${PYSITELIB}/databricks/sdk/service/settingsv2.pyo
 ${PYSITELIB}/databricks/sdk/service/sharing.py
 ${PYSITELIB}/databricks/sdk/service/sharing.pyc
 ${PYSITELIB}/databricks/sdk/service/sharing.pyo
+${PYSITELIB}/databricks/sdk/service/softwareartifacts.py
+${PYSITELIB}/databricks/sdk/service/softwareartifacts.pyc
+${PYSITELIB}/databricks/sdk/service/softwareartifacts.pyo
 ${PYSITELIB}/databricks/sdk/service/sql.py
 ${PYSITELIB}/databricks/sdk/service/sql.pyc
 ${PYSITELIB}/databricks/sdk/service/sql.pyo
