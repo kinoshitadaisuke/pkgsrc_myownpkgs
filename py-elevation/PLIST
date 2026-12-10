@@ -16,6 +16,7 @@ ${PYSITELIB}/elevation/cache.py
 ${PYSITELIB}/elevation/cache.pyc
 ${PYSITELIB}/elevation/cache.pyo
 ${PYSITELIB}/elevation/datasets/AW3D30.yaml
+${PYSITELIB}/elevation/datasets/GEDTM30.yaml
 ${PYSITELIB}/elevation/datasets/GLO-30.yaml
 ${PYSITELIB}/elevation/datasets/GLO-90.yaml
 ${PYSITELIB}/elevation/datasets/MAPZEN.yaml
