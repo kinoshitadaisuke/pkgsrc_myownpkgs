@@ -8,6 +8,9 @@ ${PYSITELIB}/umap/aligned_umap.pyo
 ${PYSITELIB}/umap/distances.py
 ${PYSITELIB}/umap/distances.pyc
 ${PYSITELIB}/umap/distances.pyo
+${PYSITELIB}/umap/label_prop.py
+${PYSITELIB}/umap/label_prop.pyc
+${PYSITELIB}/umap/label_prop.pyo
 ${PYSITELIB}/umap/layouts.py
 ${PYSITELIB}/umap/layouts.pyc
 ${PYSITELIB}/umap/layouts.pyo
@@ -17,6 +20,7 @@ ${PYSITELIB}/umap/parametric_umap.pyo
 ${PYSITELIB}/umap/plot.py
 ${PYSITELIB}/umap/plot.pyc
 ${PYSITELIB}/umap/plot.pyo
+${PYSITELIB}/umap/py.typed
 ${PYSITELIB}/umap/sparse.py
 ${PYSITELIB}/umap/sparse.pyc
 ${PYSITELIB}/umap/sparse.pyo
