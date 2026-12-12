@@ -158,6 +158,9 @@ ${PYSITELIB}/instagrapi/realtime/fbns.pyo
 ${PYSITELIB}/instagrapi/realtime/mqttot.py
 ${PYSITELIB}/instagrapi/realtime/mqttot.pyc
 ${PYSITELIB}/instagrapi/realtime/mqttot.pyo
+${PYSITELIB}/instagrapi/secondary.py
+${PYSITELIB}/instagrapi/secondary.pyc
+${PYSITELIB}/instagrapi/secondary.pyo
 ${PYSITELIB}/instagrapi/story.py
 ${PYSITELIB}/instagrapi/story.pyc
 ${PYSITELIB}/instagrapi/story.pyo
