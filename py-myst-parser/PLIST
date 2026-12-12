@@ -79,6 +79,9 @@ ${PYSITELIB}/myst_parser/parsers/sphinx_.py
 ${PYSITELIB}/myst_parser/parsers/sphinx_.pyc
 ${PYSITELIB}/myst_parser/parsers/sphinx_.pyo
 ${PYSITELIB}/myst_parser/py.typed
+${PYSITELIB}/myst_parser/slugs.py
+${PYSITELIB}/myst_parser/slugs.pyc
+${PYSITELIB}/myst_parser/slugs.pyo
 ${PYSITELIB}/myst_parser/sphinx_.py
 ${PYSITELIB}/myst_parser/sphinx_.pyc
 ${PYSITELIB}/myst_parser/sphinx_.pyo
