@@ -189,6 +189,9 @@ ${PYSITELIB}/algoliasearch/abtesting_v3/models/metric_result.pyo
 ${PYSITELIB}/algoliasearch/abtesting_v3/models/metrics_filter.py
 ${PYSITELIB}/algoliasearch/abtesting_v3/models/metrics_filter.pyc
 ${PYSITELIB}/algoliasearch/abtesting_v3/models/metrics_filter.pyo
+${PYSITELIB}/algoliasearch/abtesting_v3/models/metrics_filter_parameters.py
+${PYSITELIB}/algoliasearch/abtesting_v3/models/metrics_filter_parameters.pyc
+${PYSITELIB}/algoliasearch/abtesting_v3/models/metrics_filter_parameters.pyo
 ${PYSITELIB}/algoliasearch/abtesting_v3/models/minimum_detectable_effect.py
 ${PYSITELIB}/algoliasearch/abtesting_v3/models/minimum_detectable_effect.pyc
 ${PYSITELIB}/algoliasearch/abtesting_v3/models/minimum_detectable_effect.pyo
@@ -2209,6 +2212,9 @@ ${PYSITELIB}/algoliasearch/recommend/models/facet_filters.pyo
 ${PYSITELIB}/algoliasearch/recommend/models/facet_ordering.py
 ${PYSITELIB}/algoliasearch/recommend/models/facet_ordering.pyc
 ${PYSITELIB}/algoliasearch/recommend/models/facet_ordering.pyo
+${PYSITELIB}/algoliasearch/recommend/models/facet_request_scope.py
+${PYSITELIB}/algoliasearch/recommend/models/facet_request_scope.pyc
+${PYSITELIB}/algoliasearch/recommend/models/facet_request_scope.pyo
 ${PYSITELIB}/algoliasearch/recommend/models/facet_stats.py
 ${PYSITELIB}/algoliasearch/recommend/models/facet_stats.pyc
 ${PYSITELIB}/algoliasearch/recommend/models/facet_stats.pyo
@@ -2227,6 +2233,9 @@ ${PYSITELIB}/algoliasearch/recommend/models/get_recommendations_params.pyo
 ${PYSITELIB}/algoliasearch/recommend/models/get_recommendations_response.py
 ${PYSITELIB}/algoliasearch/recommend/models/get_recommendations_response.pyc
 ${PYSITELIB}/algoliasearch/recommend/models/get_recommendations_response.pyo
+${PYSITELIB}/algoliasearch/recommend/models/global_request_scope.py
+${PYSITELIB}/algoliasearch/recommend/models/global_request_scope.pyc
+${PYSITELIB}/algoliasearch/recommend/models/global_request_scope.pyo
 ${PYSITELIB}/algoliasearch/recommend/models/hide_consequence_object.py
 ${PYSITELIB}/algoliasearch/recommend/models/hide_consequence_object.pyc
 ${PYSITELIB}/algoliasearch/recommend/models/hide_consequence_object.pyo
@@ -2338,6 +2347,9 @@ ${PYSITELIB}/algoliasearch/recommend/models/remove_words_if_no_results.pyo
 ${PYSITELIB}/algoliasearch/recommend/models/rendering_content.py
 ${PYSITELIB}/algoliasearch/recommend/models/rendering_content.pyc
 ${PYSITELIB}/algoliasearch/recommend/models/rendering_content.pyo
+${PYSITELIB}/algoliasearch/recommend/models/request_scope.py
+${PYSITELIB}/algoliasearch/recommend/models/request_scope.pyc
+${PYSITELIB}/algoliasearch/recommend/models/request_scope.pyo
 ${PYSITELIB}/algoliasearch/recommend/models/result_card.py
 ${PYSITELIB}/algoliasearch/recommend/models/result_card.pyc
 ${PYSITELIB}/algoliasearch/recommend/models/result_card.pyo
