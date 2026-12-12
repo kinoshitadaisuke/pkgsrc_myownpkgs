@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (databricks_sdk-0.164.0.tar.gz) = 2605a113800fb0aa17a8adb061f1b1fc8c609b2079c1f48493acbb2a3cc54776
-SHA512 (databricks_sdk-0.164.0.tar.gz) = be02f778a1b5a6a05db2b0265bfa49e49b7e40cf00725b995e4a4726a55f58956c9f0b7c0b92e5530ccde49d5aac6c9f2fe3a204f55d18c03ff729c2b36f0564
-Size (databricks_sdk-0.164.0.tar.gz) = 1257576 bytes
+BLAKE2s (databricks_sdk-0.165.0.tar.gz) = 54e89a2c0cbdc230b9e2cc2fb1c5d3f45780722e78f1e7eb2015e57f95086c00
+SHA512 (databricks_sdk-0.165.0.tar.gz) = defc439265208235850051a603033a5a92e2772030760458675e8eebaea247ccc7b7810c5b463c91a3f515f1e6be0922c74282840d9b1a6d632ea0887aae22a2
+Size (databricks_sdk-0.165.0.tar.gz) = 1263175 bytes
