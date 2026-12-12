@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (starplot/0.22.0.tar.gz) = a5723a2f5456fecaa798d6cec376af2e03fad69bf1aab4ad5e4ab40db6962a52
-SHA512 (starplot/0.22.0.tar.gz) = 2acd28dc9e2fd600306a1e73ef4d0ca88db507ab0b18b6f93edc9b93fb1f5d45b9b3c4e46700f043391ece31f22bab383ce28381a1c67d6432f557af4cce1aae
-Size (starplot/0.22.0.tar.gz) = 1486616 bytes
+BLAKE2s (starplot/0.23.0.tar.gz) = 2baf8fada22a5d121e9e5d3659f4f7966d7d585c815ab6129199e497ce632535
+SHA512 (starplot/0.23.0.tar.gz) = ada8efc731f9cd2e28331db0489109472ea79ecf74803bc08f5fdfdb63d080d29614da8cf448208e1dbee823772bffed883cd4456748a515ae7126bab8ad57d3
+Size (starplot/0.23.0.tar.gz) = 1638683 bytes
