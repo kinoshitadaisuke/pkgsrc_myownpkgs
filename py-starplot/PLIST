@@ -14,9 +14,6 @@ ${PYSITELIB}/starplot/callables.pyo
 ${PYSITELIB}/starplot/cli.py
 ${PYSITELIB}/starplot/cli.pyc
 ${PYSITELIB}/starplot/cli.pyo
-${PYSITELIB}/starplot/config.py
-${PYSITELIB}/starplot/config.pyc
-${PYSITELIB}/starplot/config.pyo
 ${PYSITELIB}/starplot/constants.py
 ${PYSITELIB}/starplot/constants.pyc
 ${PYSITELIB}/starplot/constants.pyo
@@ -135,6 +132,9 @@ ${PYSITELIB}/starplot/plotters/dsos.pyo
 ${PYSITELIB}/starplot/plotters/gridlines.py
 ${PYSITELIB}/starplot/plotters/gridlines.pyc
 ${PYSITELIB}/starplot/plotters/gridlines.pyo
+${PYSITELIB}/starplot/plotters/image.py
+${PYSITELIB}/starplot/plotters/image.pyc
+${PYSITELIB}/starplot/plotters/image.pyo
 ${PYSITELIB}/starplot/plotters/legend.py
 ${PYSITELIB}/starplot/plotters/legend.pyc
 ${PYSITELIB}/starplot/plotters/legend.pyo
@@ -153,6 +153,9 @@ ${PYSITELIB}/starplot/profile.pyo
 ${PYSITELIB}/starplot/projections.py
 ${PYSITELIB}/starplot/projections.pyc
 ${PYSITELIB}/starplot/projections.pyo
+${PYSITELIB}/starplot/settings.py
+${PYSITELIB}/starplot/settings.pyc
+${PYSITELIB}/starplot/settings.pyo
 ${PYSITELIB}/starplot/styles/__init__.py
 ${PYSITELIB}/starplot/styles/__init__.pyc
 ${PYSITELIB}/starplot/styles/__init__.pyo
