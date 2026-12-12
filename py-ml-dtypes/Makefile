@@ -1,6 +1,6 @@
 # $NetBSD$
 
-DISTNAME=	ml_dtypes-0.6.0
+DISTNAME=	ml_dtypes-0.7.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	devel math
 MASTER_SITES=	${MASTER_SITE_PYPI:=m/ml_dtypes/}
@@ -14,6 +14,7 @@ USE_LANGUAGES+=	c
 USE_LANGUAGES+=	c++
 
 BUILD_DEPENDS+=	${PYPKGPREFIX}-scikit-build>=0:../../devel/py-scikit-build
+BUILD_DEPENDS+=	${PYPKGPREFIX}-scikit-build-core>=0:../../devel/py-scikit-build-core
 DEPENDS+=	${PYPKGPREFIX}-numpy>=2.3.0:../../math/py-numpy
 
 # url2pkg-marker (please do not remove this line.)
