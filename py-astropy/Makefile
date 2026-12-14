@@ -1,6 +1,6 @@
 # $NetBSD$
 
-DISTNAME=	astropy-8.0.2
+DISTNAME=	astropy-8.0.3
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	math python
 MASTER_SITES=	${MASTER_SITE_PYPI:=a/astropy/}
