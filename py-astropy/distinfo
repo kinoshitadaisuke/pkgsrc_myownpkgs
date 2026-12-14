@@ -1,6 +1,6 @@
 $NetBSD: distinfo,v 1.3 2021/10/26 10:56:00 nia Exp $
 
-BLAKE2s (astropy-7.2.4.tar.gz) = b5ebdcc5cf1653dd4e1382ce4e1f2453024d0980d1ef201762b34b996447c195
-SHA512 (astropy-7.2.4.tar.gz) = e9b2b9531b997168169eb0367f3694ba28548c417548647f342e41d73c667465db45455e2bc83bf860f03598cf5d13d01cde7a4d6af1759e1b7f489e05ee358e
-Size (astropy-7.2.4.tar.gz) = 7132167 bytes
+BLAKE2s (astropy-8.0.2.tar.gz) = 6d0ae9f0d298122f957978c670c2757ede3567b20476c1dfbce9fdcf6cb38b7e
+SHA512 (astropy-8.0.2.tar.gz) = 38f49339167110fb340d6a59bd2978c05ac1e88fb0d5a99c1360f1d3ea88e5a76be3132815c685bc07d8fc4352fc4b065a8027e0cd357f7b863ab0a9f1e2df08
+Size (astropy-8.0.2.tar.gz) = 7178167 bytes
 SHA1 (patch-pyproject.toml) = 14d5760f74df9dba64dd9dc4f120730bb39dafb1
