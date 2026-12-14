@@ -19,9 +19,6 @@ ${PYSITELIB}/synphot/blackbody.pyo
 ${PYSITELIB}/synphot/compat.py
 ${PYSITELIB}/synphot/compat.pyc
 ${PYSITELIB}/synphot/compat.pyo
-${PYSITELIB}/synphot/compat_specutils.py
-${PYSITELIB}/synphot/compat_specutils.pyc
-${PYSITELIB}/synphot/compat_specutils.pyo
 ${PYSITELIB}/synphot/config.py
 ${PYSITELIB}/synphot/config.pyc
 ${PYSITELIB}/synphot/config.pyo
@@ -56,7 +53,7 @@ ${PYSITELIB}/synphot/specio.pyo
 ${PYSITELIB}/synphot/spectrum.py
 ${PYSITELIB}/synphot/spectrum.pyc
 ${PYSITELIB}/synphot/spectrum.pyo
-${PYSITELIB}/synphot/synphot_utils.so
+${PYSITELIB}/synphot/synphot_utils.abi3.so
 ${PYSITELIB}/synphot/tests/__init__.py
 ${PYSITELIB}/synphot/tests/__init__.pyc
 ${PYSITELIB}/synphot/tests/__init__.pyo
