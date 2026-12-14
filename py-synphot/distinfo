@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (synphot-1.8.0.tar.gz) = c9993a38a03a963f888a0d20b7484c10056dde954971fb142946334f5040d0a7
-SHA512 (synphot-1.8.0.tar.gz) = 1574be4873667a2cb68a5a4117ec699ebbc4d1baa16e7595a3a9806e3eed1d272cfc93ff307389480a62a940fc6b67bcd8bc48dc3d59178c74ae830434b80294
-Size (synphot-1.8.0.tar.gz) = 1366841 bytes
+BLAKE2s (synphot-1.9.0.tar.gz) = 9d25e966c0e9c307304aa6c400bf62879c0c4fdc08d849eea045903addf89fb7
+SHA512 (synphot-1.9.0.tar.gz) = b275f108a2b322ecd14888b8e5498ac65e50fabd0f47938609faa421fe013befdf35da91debec16f30d1f8cd9e1c413e01727b347e6459000a608dbabe7a074a
+Size (synphot-1.9.0.tar.gz) = 1366021 bytes
