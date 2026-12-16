@@ -182,6 +182,9 @@ ${PYSITELIB}/dask/array/reshape.pyo
 ${PYSITELIB}/dask/array/routines.py
 ${PYSITELIB}/dask/array/routines.pyc
 ${PYSITELIB}/dask/array/routines.pyo
+${PYSITELIB}/dask/array/scipy_compat.py
+${PYSITELIB}/dask/array/scipy_compat.pyc
+${PYSITELIB}/dask/array/scipy_compat.pyo
 ${PYSITELIB}/dask/array/slicing.py
 ${PYSITELIB}/dask/array/slicing.pyc
 ${PYSITELIB}/dask/array/slicing.pyo
@@ -971,6 +974,9 @@ ${PYSITELIB}/dask/tests/test_callbacks.pyo
 ${PYSITELIB}/dask/tests/test_cli.py
 ${PYSITELIB}/dask/tests/test_cli.pyc
 ${PYSITELIB}/dask/tests/test_cli.pyo
+${PYSITELIB}/dask/tests/test_compatibility.py
+${PYSITELIB}/dask/tests/test_compatibility.pyc
+${PYSITELIB}/dask/tests/test_compatibility.pyo
 ${PYSITELIB}/dask/tests/test_composite_expr.py
 ${PYSITELIB}/dask/tests/test_composite_expr.pyc
 ${PYSITELIB}/dask/tests/test_composite_expr.pyo
