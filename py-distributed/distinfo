@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (distributed-2026.8.0.tar.gz) = 616158b66f4f131e51550397ab79f253db692fd5d4a7db58c97af18d67f2cae5
-SHA512 (distributed-2026.8.0.tar.gz) = 9664602238e71bd2c93d6d66cc7395f91ce209ababcf17a57ab3f442b12fe9ebc534c58b3b754f491011fd7dc352c02987d3c465fa4d9ec38f0ce21ee691c90e
-Size (distributed-2026.8.0.tar.gz) = 2465942 bytes
+BLAKE2s (distributed-2026.11.0.tar.gz) = 2e9f8258b95df1a113643492465cad12f6a190d49b4f71b77955da8e17924d85
+SHA512 (distributed-2026.11.0.tar.gz) = 5a36f8ca086508e28dbab8b99d92251e394197c616a0ee8e2b44dda17f5fd2b97024e4b4344be4f192f68d3095cd72c7143c569ba55b8a83f1c3bf1c9e32a3cb
+Size (distributed-2026.11.0.tar.gz) = 2493492 bytes
