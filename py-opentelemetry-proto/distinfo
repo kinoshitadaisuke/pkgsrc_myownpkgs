@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (opentelemetry_proto-1.45.3.tar.gz) = f935635b8acd0b7569aae6ee19df9d2318481a926bd79bab67c211ceeec4c291
-SHA512 (opentelemetry_proto-1.45.3.tar.gz) = ba7d742bb3674e0d0f254928fc0169aa3438ed1b0d2c711a9ca77771958c1052872962c7ac4821f5ea482b6b3158af2827ed05acc7d0b61ce66c028bdaaaaa09
-Size (opentelemetry_proto-1.45.3.tar.gz) = 46490 bytes
+BLAKE2s (opentelemetry_proto-1.46.0.tar.gz) = 11377215b97d864a5aad752102dbea1535655c9e7117e26c5953903e97f2863e
+SHA512 (opentelemetry_proto-1.46.0.tar.gz) = 8e97096af3dd26831403dadf7c218cb4c7b872750e0d1fa94a87ea6c74ca8428dea98a211804a851c479f12b0153556724401847188c3ab3ed35f7257c9298bc
+Size (opentelemetry_proto-1.46.0.tar.gz) = 46495 bytes
