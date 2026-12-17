@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (fastavro-1.13.1.tar.gz) = 01eda1c0fb0951b6e89c913f180e109cc59d2395228a79d3542fd5d9a3c4d8bf
-SHA512 (fastavro-1.13.1.tar.gz) = 119e653ddc0251e3c1a2a30b4b2d5aacda0009267459ec98d6744eed4bce0f4d5549b8bcf743f8cdb761d38425776ee24d8b5c3fb40dbf1ca5175c23db0cf6ac
-Size (fastavro-1.13.1.tar.gz) = 1126240 bytes
+BLAKE2s (fastavro-1.14.0.tar.gz) = 2b215eaf83f191ceb7a58009c1aac872fcd9fc9156bb8c4961fb7fef701650b7
+SHA512 (fastavro-1.14.0.tar.gz) = 0ec06b0ba38ff6fb1ee265a95dde4b01351b81b9c56c99a130dc4246a3e84399d79f8c4e1a402f914e9e4823ccc6100603ab8568a0f9a01435005ae8f3ad075e
+Size (fastavro-1.14.0.tar.gz) = 1178146 bytes
