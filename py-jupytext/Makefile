@@ -1,7 +1,7 @@
 # $NetBSD$
 
 GITHUB_PROJECT=	jupytext
-DISTNAME=	1.15.2
+DISTNAME=	1.16.0
 GITHUB_TAG=	refs/tags/v${DISTNAME}
 PKGNAME=	${PYPKGPREFIX}-${GITHUB_PROJECT}-${DISTNAME}
 CATEGORIES=	textproc python
@@ -15,7 +15,7 @@ LICENSE=	mit
 WRKSRC=	${WRKDIR}/${GITHUB_PROJECT}-${DISTNAME}
 
 BUILD_DEPENDS+=	${PYPKGPREFIX}-jupyter_packaging>=0.7.9:../../devel/py-jupyter_packaging
-BUILD_DEPENDS+=	${PYPKGPREFIX}-jupyterlab>=3:../../pkgsrc_myownpkgs/py-jupyterlab
+BUILD_DEPENDS+=	${PYPKGPREFIX}-jupyterlab>=3:../../www/py-jupyterlab
 BUILD_DEPENDS+=	${PYPKGPREFIX}-setuptools>=40.8.0:../../devel/py-setuptools
 BUILD_DEPENDS+=	${PYPKGPREFIX}-wheel>=0:../../devel/py-wheel
 
@@ -38,6 +38,9 @@ DEPENDS+=	${PYPKGPREFIX}-yaml>=0:../../textproc/py-yaml
 DEPENDS+=	${PYPKGPREFIX}-toml>=0:../../textproc/py-toml
 DEPENDS+=	${PYPKGPREFIX}-markdown-it-py>=1.0.0:../../textproc/py-markdown-it-py
 DEPENDS+=	${PYPKGPREFIX}-mdit-py-plugins>=0:../../pkgsrc_myownpkgs/py-mdit-py-plugins
+DEPENDS+=	${PYPKGPREFIX}-hatchling>=0:../../devel/py-hatchling
+DEPENDS+=	${PYPKGPREFIX}-jupyter-builder>=0:../../devel/py-jupyter-builder
+DEPENDS+=	${PYPKGPREFIX}-hatch-jupyter-builder>=0:../../devel/py-hatch-jupyter-builder
 
 USE_LANGUAGES=	c++
 
