@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (opentelemetry_api-1.46.0.tar.gz) = c099632dd5f6592661e1d2ca832123a8a271bd1ee4bb94e34acb383c6512af2b
-SHA512 (opentelemetry_api-1.46.0.tar.gz) = 729442e98a484f1e9fd23b5c4412bd5680224bee9dabf7e89e7c2e6322b06fb2d218e92009b870e7e401ed1352f9636cbffeb3f5f43908c73ded27b132ae2537
-Size (opentelemetry_api-1.46.0.tar.gz) = 85312 bytes
+BLAKE2s (opentelemetry_api-1.46.1.tar.gz) = 71dff73aa34a714acf3dbd5faaa9acc9e05911a10ecd651f63f57e7ed9e4f256
+SHA512 (opentelemetry_api-1.46.1.tar.gz) = a84b45226a812e84b37977d9f2cd3ca4927b278c720042e54dfc14133a6805807842cb165dfcebe3e4dd6680615f52849d656bf768241260027f051b36dcc794
+Size (opentelemetry_api-1.46.1.tar.gz) = 85301 bytes
