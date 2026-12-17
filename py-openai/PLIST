@@ -1167,6 +1167,9 @@ ${PYSITELIB}/openai/types/admin/organization/organization_user.pyo
 ${PYSITELIB}/openai/types/admin/organization/project.py
 ${PYSITELIB}/openai/types/admin/organization/project.pyc
 ${PYSITELIB}/openai/types/admin/organization/project.pyo
+${PYSITELIB}/openai/types/admin/organization/project_api_key_spend_limit.py
+${PYSITELIB}/openai/types/admin/organization/project_api_key_spend_limit.pyc
+${PYSITELIB}/openai/types/admin/organization/project_api_key_spend_limit.pyo
 ${PYSITELIB}/openai/types/admin/organization/project_create_params.py
 ${PYSITELIB}/openai/types/admin/organization/project_create_params.pyc
 ${PYSITELIB}/openai/types/admin/organization/project_create_params.pyo
