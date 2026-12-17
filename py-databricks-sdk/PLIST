@@ -41,6 +41,9 @@ ${PYSITELIB}/databricks/sdk/client_types.pyo
 ${PYSITELIB}/databricks/sdk/clock.py
 ${PYSITELIB}/databricks/sdk/clock.pyc
 ${PYSITELIB}/databricks/sdk/clock.pyo
+${PYSITELIB}/databricks/sdk/common/__init__.py
+${PYSITELIB}/databricks/sdk/common/__init__.pyc
+${PYSITELIB}/databricks/sdk/common/__init__.pyo
 ${PYSITELIB}/databricks/sdk/common/lro.py
 ${PYSITELIB}/databricks/sdk/common/lro.pyc
 ${PYSITELIB}/databricks/sdk/common/lro.pyo
@@ -65,9 +68,9 @@ ${PYSITELIB}/databricks/sdk/data_plane.pyo
 ${PYSITELIB}/databricks/sdk/dbutils.py
 ${PYSITELIB}/databricks/sdk/dbutils.pyc
 ${PYSITELIB}/databricks/sdk/dbutils.pyo
-${PYSITELIB}/databricks/sdk/environments.py
-${PYSITELIB}/databricks/sdk/environments.pyc
-${PYSITELIB}/databricks/sdk/environments.pyo
+${PYSITELIB}/databricks/sdk/environments/__init__.py
+${PYSITELIB}/databricks/sdk/environments/__init__.pyc
+${PYSITELIB}/databricks/sdk/environments/__init__.pyo
 ${PYSITELIB}/databricks/sdk/errors/__init__.py
 ${PYSITELIB}/databricks/sdk/errors/__init__.pyc
 ${PYSITELIB}/databricks/sdk/errors/__init__.pyo
@@ -137,9 +140,9 @@ ${PYSITELIB}/databricks/sdk/mixins/sharing.pyo
 ${PYSITELIB}/databricks/sdk/mixins/workspace.py
 ${PYSITELIB}/databricks/sdk/mixins/workspace.pyc
 ${PYSITELIB}/databricks/sdk/mixins/workspace.pyo
-${PYSITELIB}/databricks/sdk/oauth.py
-${PYSITELIB}/databricks/sdk/oauth.pyc
-${PYSITELIB}/databricks/sdk/oauth.pyo
+${PYSITELIB}/databricks/sdk/oauth/__init__.py
+${PYSITELIB}/databricks/sdk/oauth/__init__.pyc
+${PYSITELIB}/databricks/sdk/oauth/__init__.pyo
 ${PYSITELIB}/databricks/sdk/oidc.py
 ${PYSITELIB}/databricks/sdk/oidc.pyc
 ${PYSITELIB}/databricks/sdk/oidc.pyo
@@ -225,6 +228,9 @@ ${PYSITELIB}/databricks/sdk/service/files.pyo
 ${PYSITELIB}/databricks/sdk/service/genieagents.py
 ${PYSITELIB}/databricks/sdk/service/genieagents.pyc
 ${PYSITELIB}/databricks/sdk/service/genieagents.pyo
+${PYSITELIB}/databricks/sdk/service/geniemigrate.py
+${PYSITELIB}/databricks/sdk/service/geniemigrate.pyc
+${PYSITELIB}/databricks/sdk/service/geniemigrate.pyo
 ${PYSITELIB}/databricks/sdk/service/iam.py
 ${PYSITELIB}/databricks/sdk/service/iam.pyc
 ${PYSITELIB}/databricks/sdk/service/iam.pyo
