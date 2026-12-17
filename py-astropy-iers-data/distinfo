@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (astropy_iers_data-0.2026.11.23.0.35.53.tar.gz) = c47b86ca4437cba14afbdbc5de46e6140bbddbb6e14cfba6beb48a060c9f03b4
-SHA512 (astropy_iers_data-0.2026.11.23.0.35.53.tar.gz) = 230faa9ddd649bfdcf71df3fcba668ad33dd920789226b3b584de26ecb1e11156e3cd181308ea0c22db229024c5283675094557a9271fe04716e6e49090d0145
-Size (astropy_iers_data-0.2026.11.23.0.35.53.tar.gz) = 2011368 bytes
+BLAKE2s (astropy_iers_data-0.2026.11.30.0.36.9.tar.gz) = 4b204d45e06287fbaabbb5f98b4bdbe2f0e17eaa5b6781a51ac902a5c45eb535
+SHA512 (astropy_iers_data-0.2026.11.30.0.36.9.tar.gz) = 5c7a0b4c9c3bdbc512730e8d5025f9d5d17eee52f6a37bac28b5c1867e37d38420af36c60b6ba4c82fbfae496eab24a9b812c19dc161d2bd9ff510be0e5051d1
+Size (astropy_iers_data-0.2026.11.30.0.36.9.tar.gz) = 2012002 bytes
