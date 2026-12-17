@@ -146,6 +146,9 @@ ${PYSITELIB}/instagrapi/native/go.mod
 ${PYSITELIB}/instagrapi/native/go.sum
 ${PYSITELIB}/instagrapi/native/patches.json
 ${PYSITELIB}/instagrapi/native/peer_contracts_test.go
+${PYSITELIB}/instagrapi/public_curl.py
+${PYSITELIB}/instagrapi/public_curl.pyc
+${PYSITELIB}/instagrapi/public_curl.pyo
 ${PYSITELIB}/instagrapi/realtime/__init__.py
 ${PYSITELIB}/instagrapi/realtime/__init__.pyc
 ${PYSITELIB}/instagrapi/realtime/__init__.pyo
