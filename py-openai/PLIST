@@ -1707,6 +1707,9 @@ ${PYSITELIB}/openai/types/beta/agent_session.pyo
 ${PYSITELIB}/openai/types/beta/agent_session_assistant_message.py
 ${PYSITELIB}/openai/types/beta/agent_session_assistant_message.pyc
 ${PYSITELIB}/openai/types/beta/agent_session_assistant_message.pyo
+${PYSITELIB}/openai/types/beta/agent_session_budget_reached_event.py
+${PYSITELIB}/openai/types/beta/agent_session_budget_reached_event.pyc
+${PYSITELIB}/openai/types/beta/agent_session_budget_reached_event.pyo
 ${PYSITELIB}/openai/types/beta/agent_session_created_event.py
 ${PYSITELIB}/openai/types/beta/agent_session_created_event.pyc
 ${PYSITELIB}/openai/types/beta/agent_session_created_event.pyo
