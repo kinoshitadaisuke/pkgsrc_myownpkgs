@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (algoliasearch-4.53.0.tar.gz) = 2e5f7f39ce53901e91a83f103a75912a14a8ea453171515514bb4cd7f2ececf9
-SHA512 (algoliasearch-4.53.0.tar.gz) = debaa0a84065f8c774fd0ce26516d1fdfd272901b62f223cbac7a2b49ccd38b5221c40b365e9f53a6f925c37decaa4784a67887a48d0b286448bdff595c8d046
-Size (algoliasearch-4.53.0.tar.gz) = 508825 bytes
+BLAKE2s (algoliasearch-4.53.1.tar.gz) = 3c05adc103e3279ea31eeb0f0f6b1e72517dc1a5dbc82ed06c818c2be4039006
+SHA512 (algoliasearch-4.53.1.tar.gz) = cf0836d6e4a22a11a1a554964f9f56284fc265eed61e630e64dd8341faf8d4057a989cde273aeb5ed04966b9d5574718fd241ab67212e543e14e86af4949e16e
+Size (algoliasearch-4.53.1.tar.gz) = 513090 bytes
