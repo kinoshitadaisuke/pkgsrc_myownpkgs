@@ -1,6 +1,6 @@
 # $NetBSD$
 
-VERS=		1.13.1
+VERS=		1.14.0
 DISTNAME=	fastavro-${VERS}
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
