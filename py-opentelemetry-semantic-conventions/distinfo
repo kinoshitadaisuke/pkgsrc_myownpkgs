@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (opentelemetry_semantic_conventions-0.66b3.tar.gz) = d671b9cc71a36aa66a0ccaf7a39c5386578b17e9fbe03e58d180bdc6d9813241
-SHA512 (opentelemetry_semantic_conventions-0.66b3.tar.gz) = f346ce56f73d69a0333b5d942c9c928665e04755931230e189f86769924fe76ec879e80ae909076ce830bac5654ad88bc0036ff6c9d0ca8c3d7d820abe9ec547
-Size (opentelemetry_semantic_conventions-0.66b3.tar.gz) = 150247 bytes
+BLAKE2s (opentelemetry_semantic_conventions-0.67b0.tar.gz) = 71be8e011d3b1770d7de0d011e28a7ca020354fee587fd6c248e5a6e3ce7ff91
+SHA512 (opentelemetry_semantic_conventions-0.67b0.tar.gz) = 52f9eb52a8d4b501e4bf010ef9e4bc78615cecf55fe440ba01bf0352071f3cfae8227396bf4c01fd3dbca16b77d97ae36bcb0fa1dddc2a92abd23b67ab09d0e8
+Size (opentelemetry_semantic_conventions-0.67b0.tar.gz) = 163103 bytes
