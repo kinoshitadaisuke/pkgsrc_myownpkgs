@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (edge_tts-7.4.1.tar.gz) = bb6efd2b04f8d0ff347e49769871d073663c46d28078a144aa64d699bde9a32e
-SHA512 (edge_tts-7.4.1.tar.gz) = 6c0536e94e79d99f508da76957c355a65902c28906e6c8aa2cddfe2a51d7e3973f66b0fc52042e2061c3337548f23b4ef472d67c9c9bb0e1503bd3c300566706
-Size (edge_tts-7.4.1.tar.gz) = 54753 bytes
+BLAKE2s (edge_tts-7.4.2.tar.gz) = 33bb42396c7d931bc23da2373d6450bbf15f5a6dff7e748eba83d111756e1108
+SHA512 (edge_tts-7.4.2.tar.gz) = 940bc50e3237dff8ebbfc992f7b56309ecd8f48c6ab45f8ff8a8934b97d95d6db1b326f63dd95c6b672ee050584d2458b5dd1037c51a45d141c42a59ce1728ed
+Size (edge_tts-7.4.2.tar.gz) = 55540 bytes
