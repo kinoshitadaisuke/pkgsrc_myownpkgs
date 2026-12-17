@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (pynndescent-0.7.0.tar.gz) = 08b8256e9ee32feb31f6ae64f71e29d07dbe64c276c8de5972822b2a80bb8b36
-SHA512 (pynndescent-0.7.0.tar.gz) = 49b6fa2c74332a3d1900f517a2664ecb4fa3086498f2ceda266c23fe96cf5d9ed17a2623a4c7c459cd116a7dac45a82ea6ef35e47db979fd0172d1d8c71120da
-Size (pynndescent-0.7.0.tar.gz) = 3040551 bytes
+BLAKE2s (pynndescent-0.8.0.tar.gz) = 298a0623163894b0354c437fda658958ece81fd19f9f2d8d6105d17eda03cd74
+SHA512 (pynndescent-0.8.0.tar.gz) = b4c6ef8325615e18261cc908c57ace034da5dc77058126593d7dfe0717d0962a9e0be6586bdbb2f041ef7e0871933e31fd2cec0908a844e6b645ab7bc08cca09
+Size (pynndescent-0.8.0.tar.gz) = 3175035 bytes
