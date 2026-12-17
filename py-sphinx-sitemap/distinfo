@@ -1,6 +1,6 @@
 $NetBSD$
 
-BLAKE2s (sphinx_sitemap-2.9.0.tar.gz) = d712270a4f6ad849db5a70c8f98a2beed1e91000e07dd7bf83851209e15d4afe
-SHA512 (sphinx_sitemap-2.9.0.tar.gz) = b7d5852d3ad678cb3adbbf34e4a9e50d5b7ca45f4c2e850b2af93c4feae29849cc8b7e7c462442d3588a3a4e7db72e244a552013954969c554cdfa3e63cc1da0
-Size (sphinx_sitemap-2.9.0.tar.gz) = 6978 bytes
+BLAKE2s (sphinx_sitemap-2.9.1.tar.gz) = ceec5eb3a7345395165dee78b65bcff4ea57152238e21fcd67859831aaccf7f1
+SHA512 (sphinx_sitemap-2.9.1.tar.gz) = e371be3ebf4a248d538bd31711d8350048508516d7378beb9c651d717b494389788b79f66657bb1e379885baac8e424b10a1ee3796b60cddaae19a237b0c21fb
+Size (sphinx_sitemap-2.9.1.tar.gz) = 7042 bytes
 SHA1 (patch-pyproject.toml) = 3a6414587ea714f01462213a9c71fd6c55701fc6
