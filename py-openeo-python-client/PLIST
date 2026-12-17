@@ -158,6 +158,12 @@ ${PYSITELIB}/openeo/local/processing.pyo
 ${PYSITELIB}/openeo/metadata/__init__.py
 ${PYSITELIB}/openeo/metadata/__init__.pyc
 ${PYSITELIB}/openeo/metadata/__init__.pyo
+${PYSITELIB}/openeo/metadata/_extents.py
+${PYSITELIB}/openeo/metadata/_extents.pyc
+${PYSITELIB}/openeo/metadata/_extents.pyo
+${PYSITELIB}/openeo/metadata/_jupyter.py
+${PYSITELIB}/openeo/metadata/_jupyter.pyc
+${PYSITELIB}/openeo/metadata/_jupyter.pyo
 ${PYSITELIB}/openeo/processes.py
 ${PYSITELIB}/openeo/processes.pyc
 ${PYSITELIB}/openeo/processes.pyo
@@ -300,6 +306,9 @@ ${PYSITELIB}/openeo/utils/__init__.pyo
 ${PYSITELIB}/openeo/utils/datastructure.py
 ${PYSITELIB}/openeo/utils/datastructure.pyc
 ${PYSITELIB}/openeo/utils/datastructure.pyo
+${PYSITELIB}/openeo/utils/datetime.py
+${PYSITELIB}/openeo/utils/datetime.pyc
+${PYSITELIB}/openeo/utils/datetime.pyo
 ${PYSITELIB}/openeo/utils/events.py
 ${PYSITELIB}/openeo/utils/events.pyc
 ${PYSITELIB}/openeo/utils/events.pyo
