@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (openeo-python-client/0.54.0.tar.gz) = d87a55eee2861b1c575ab99db07b29a8d448c6a4f5374b9788897af084ca87c7
-SHA512 (openeo-python-client/0.54.0.tar.gz) = 563f4a5217c6ba5357dcd7a2961fc09ae839c401da02a8db208b0a1b80ff3a80bba7c7662309dcfecd9cf293006b150a6696a9e13304c0db311ac4288704c043
-Size (openeo-python-client/0.54.0.tar.gz) = 8689314 bytes
+BLAKE2s (openeo-python-client/0.55.0.tar.gz) = 9bf605716bddc3cd8e6f62e06dfa16b99101161272abdc841f40207354b6746d
+SHA512 (openeo-python-client/0.55.0.tar.gz) = 0c690ebad487e3dff597e6b63978e6cce050b2026367fcae28a75f5798f20b7fbada6749c60484f382514f5df367d54abeb7c9a202c0c1c246afa7823243ba67
+Size (openeo-python-client/0.55.0.tar.gz) = 8742867 bytes
