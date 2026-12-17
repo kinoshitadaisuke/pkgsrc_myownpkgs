@@ -1,6 +1,6 @@
 $NetBSD$
 
-BLAKE2s (asdf_astropy-0.11.0.tar.gz) = b02a5d963e87f28f3329cb6e67d1e02d45cc95854007ea66c20ffcf7f0cf9275
-SHA512 (asdf_astropy-0.11.0.tar.gz) = d8bb195197bcc4308f76b94c36794798a8ed2f143078bb863dca7202fb28c6725f63c1ab24d4c46237f3fab3e7ee892a7f38a0559e55a69d00a8ac38514c1b06
-Size (asdf_astropy-0.11.0.tar.gz) = 82817 bytes
+BLAKE2s (asdf_astropy-0.12.0.tar.gz) = 3ec386cbe3cf74e6e0e328855439b6026ad932146c5215c77dc5307fb377a162
+SHA512 (asdf_astropy-0.12.0.tar.gz) = ff07f477e5d72219c9f2a4f54b5e1c81c3b3fa91a18f65d6aaad9542e85c3ae3e6786d4d49f2e0817658ff412e3f25fef502840664b392d20e574e562c945950
+Size (asdf_astropy-0.12.0.tar.gz) = 85497 bytes
 SHA1 (patch-pyproject.toml) = cb46e8bbf568a7d39f6dacee6fd3e71bb84efce4
