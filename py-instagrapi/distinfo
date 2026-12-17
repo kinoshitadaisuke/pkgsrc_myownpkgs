@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (instagrapi-3.2.19.tar.gz) = 4773c2880d8f67f8a826f2f6ef0b9ef9f4837c28ecdb59dca7b76ee2e18165aa
-SHA512 (instagrapi-3.2.19.tar.gz) = b87fd2786c249158b44ba852c3c0d794c045c1fa51b2f655ea9b52c9c216225655815549a4682a320675b9ef5f95ddafe0239e8e03eb57111a48723a3d18dc7c
-Size (instagrapi-3.2.19.tar.gz) = 263219 bytes
+BLAKE2s (instagrapi-3.2.20.tar.gz) = ba96d0eaec52609436855e887ae44b686e3f34b333c0e7e290d28c7e45b1c7a5
+SHA512 (instagrapi-3.2.20.tar.gz) = f4c7bb6fe3d718a8d49c029b7c633721353762995fa3a23d6f6b9b62f2246bbd29118f52c730ed307c8b16f90796b1506e40e9c810053ecb461bfe550147efe6
+Size (instagrapi-3.2.20.tar.gz) = 263566 bytes
