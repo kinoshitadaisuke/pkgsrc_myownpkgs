@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (flake8_bugbear-26.12.12.tar.gz) = 7e13ef8c2a23638ceac84418b9828d463b473cefcd30b9490900b76529f83e91
-SHA512 (flake8_bugbear-26.12.12.tar.gz) = b1c8345c29efdcb871ac3acab99f2dab79f281d0f939e20e7c891a38d332a03ba05c28a12a645cdfc4d70d734517ff3f2078f0e9a340662977b0afb4533024cf
-Size (flake8_bugbear-26.12.12.tar.gz) = 166065 bytes
+BLAKE2s (flake8_bugbear-26.12.14.tar.gz) = 40c62b4b5ad85480b1c25d4cada9c1e76562061adf2fae511b21e869f6115ca8
+SHA512 (flake8_bugbear-26.12.14.tar.gz) = e62d777ed84638fcda18a5a675f2ec0cab03419746d9a37e9a140695e67f62036bb306d915a9e6692424aa1f99e8ec7421ccfecce251f877c0c9d777e8eaf7b1
+Size (flake8_bugbear-26.12.14.tar.gz) = 169228 bytes
