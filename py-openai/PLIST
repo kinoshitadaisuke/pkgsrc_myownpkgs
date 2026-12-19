@@ -1863,6 +1863,15 @@ ${PYSITELIB}/openai/types/beta/agent_session_error_event.pyo
 ${PYSITELIB}/openai/types/beta/agent_session_event.py
 ${PYSITELIB}/openai/types/beta/agent_session_event.pyc
 ${PYSITELIB}/openai/types/beta/agent_session_event.pyo
+${PYSITELIB}/openai/types/beta/agent_session_expiration.py
+${PYSITELIB}/openai/types/beta/agent_session_expiration.pyc
+${PYSITELIB}/openai/types/beta/agent_session_expiration.pyo
+${PYSITELIB}/openai/types/beta/agent_session_expiration_param.py
+${PYSITELIB}/openai/types/beta/agent_session_expiration_param.pyc
+${PYSITELIB}/openai/types/beta/agent_session_expiration_param.pyo
+${PYSITELIB}/openai/types/beta/agent_session_expired_event.py
+${PYSITELIB}/openai/types/beta/agent_session_expired_event.pyc
+${PYSITELIB}/openai/types/beta/agent_session_expired_event.pyo
 ${PYSITELIB}/openai/types/beta/agent_session_failed_event.py
 ${PYSITELIB}/openai/types/beta/agent_session_failed_event.pyc
 ${PYSITELIB}/openai/types/beta/agent_session_failed_event.pyo
