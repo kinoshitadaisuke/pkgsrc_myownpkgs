@@ -23,6 +23,9 @@ ${PYSITELIB}/rebound/horizons.pyo
 ${PYSITELIB}/rebound/integrator.py
 ${PYSITELIB}/rebound/integrator.pyc
 ${PYSITELIB}/rebound/integrator.pyo
+${PYSITELIB}/rebound/lombscargle.py
+${PYSITELIB}/rebound/lombscargle.pyc
+${PYSITELIB}/rebound/lombscargle.pyo
 ${PYSITELIB}/rebound/ode.py
 ${PYSITELIB}/rebound/ode.pyc
 ${PYSITELIB}/rebound/ode.pyo
@@ -170,6 +173,9 @@ ${PYSITELIB}/rebound/tests/test_trace_full_bs.pyo
 ${PYSITELIB}/rebound/tests/test_trace_full_ias15.py
 ${PYSITELIB}/rebound/tests/test_trace_full_ias15.pyc
 ${PYSITELIB}/rebound/tests/test_trace_full_ias15.pyo
+${PYSITELIB}/rebound/tests/test_trace_wb.py
+${PYSITELIB}/rebound/tests/test_trace_wb.pyc
+${PYSITELIB}/rebound/tests/test_trace_wb.pyo
 ${PYSITELIB}/rebound/tests/test_transformations.py
 ${PYSITELIB}/rebound/tests/test_transformations.pyc
 ${PYSITELIB}/rebound/tests/test_transformations.pyo
