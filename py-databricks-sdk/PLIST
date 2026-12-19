@@ -306,6 +306,9 @@ ${PYSITELIB}/databricks/sdk/service/vectorsearch.pyo
 ${PYSITELIB}/databricks/sdk/service/workspace.py
 ${PYSITELIB}/databricks/sdk/service/workspace.pyc
 ${PYSITELIB}/databricks/sdk/service/workspace.pyo
+${PYSITELIB}/databricks/sdk/service/workspacefilesv2.py
+${PYSITELIB}/databricks/sdk/service/workspacefilesv2.pyc
+${PYSITELIB}/databricks/sdk/service/workspacefilesv2.pyo
 ${PYSITELIB}/databricks/sdk/useragent.py
 ${PYSITELIB}/databricks/sdk/useragent.pyc
 ${PYSITELIB}/databricks/sdk/useragent.pyo
