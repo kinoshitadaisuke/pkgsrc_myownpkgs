@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (earthengine_api-1.7.57rc0.tar.gz) = a0f1bdffecb9cebae7e3556b0345d53226300f1bb936fe496332eaa9c9be5dad
-SHA512 (earthengine_api-1.7.57rc0.tar.gz) = eb9d75b3284834a0ca55f14ccc459c75ed446140f04277d8baf3226960c700e770319cc15564d4ae27a80e439261a8736d43b45e36f92cc33bad78566f2430b0
-Size (earthengine_api-1.7.57rc0.tar.gz) = 438217 bytes
+BLAKE2s (earthengine_api-1.7.57rc1.tar.gz) = df39d3f4f1cbc03a3d5a7366b6a9924f56290f6a1de4d9c169dfef430948cd24
+SHA512 (earthengine_api-1.7.57rc1.tar.gz) = 416d252322edf31ea4daead97531ddf3cd012befc4d20b86829b06a51083818d43cfc315ecb367c0e6964a3b0fac8b789a3053bea2a62aaaad16ecaa4eb62504
+Size (earthengine_api-1.7.57rc1.tar.gz) = 438217 bytes
