@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (mlflow-3.18.1.tar.gz) = 1b2ebc7f887235515cc3d14ccfe57917e5a428eb66af809c4476e4c6556e2cf1
-SHA512 (mlflow-3.18.1.tar.gz) = a3904368fcfe9062176698bdb9c4ea9f70985afbf10027ae2558a1d0c52b60df332ce72a07466ef85ba743cae2ecbd07e45e51e9494d4655fed5dd3e96d6b039
-Size (mlflow-3.18.1.tar.gz) = 11715643 bytes
+BLAKE2s (mlflow-3.18.2.tar.gz) = 71415be530ef73d2d78ac4afc5617d07d3fc48b4d6c049d90913512fa33de013
+SHA512 (mlflow-3.18.2.tar.gz) = 39ca4e67bc0a757a797e844e3e123f6c47d5d0dafc751bc5c9463c59c08565fce5df2f500945f5b5ba00d36691351a093b97bffe3099223428dcdb4ac4ebf1d7
+Size (mlflow-3.18.2.tar.gz) = 11716487 bytes
