@@ -253,6 +253,9 @@ ${PYSITELIB}/openai/lib/beta/__init__.pyo
 ${PYSITELIB}/openai/lib/beta/agents/__init__.py
 ${PYSITELIB}/openai/lib/beta/agents/__init__.pyc
 ${PYSITELIB}/openai/lib/beta/agents/__init__.pyo
+${PYSITELIB}/openai/lib/beta/agents/_access_programs.py
+${PYSITELIB}/openai/lib/beta/agents/_access_programs.pyc
+${PYSITELIB}/openai/lib/beta/agents/_access_programs.pyo
 ${PYSITELIB}/openai/lib/beta/agents/_artifacts.py
 ${PYSITELIB}/openai/lib/beta/agents/_artifacts.pyc
 ${PYSITELIB}/openai/lib/beta/agents/_artifacts.pyo
