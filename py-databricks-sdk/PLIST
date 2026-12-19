@@ -20,6 +20,9 @@ ${PYSITELIB}/databricks/sdk/_sandbox_grpc/sandbox_service_pb2.pyo
 ${PYSITELIB}/databricks/sdk/_sandbox_grpc/sandbox_service_pb2_grpc.py
 ${PYSITELIB}/databricks/sdk/_sandbox_grpc/sandbox_service_pb2_grpc.pyc
 ${PYSITELIB}/databricks/sdk/_sandbox_grpc/sandbox_service_pb2_grpc.pyo
+${PYSITELIB}/databricks/sdk/_sse.py
+${PYSITELIB}/databricks/sdk/_sse.pyc
+${PYSITELIB}/databricks/sdk/_sse.pyo
 ${PYSITELIB}/databricks/sdk/_widgets/__init__.py
 ${PYSITELIB}/databricks/sdk/_widgets/__init__.pyc
 ${PYSITELIB}/databricks/sdk/_widgets/__init__.pyo
