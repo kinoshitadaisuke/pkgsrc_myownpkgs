@@ -2010,6 +2010,9 @@ ${PYSITELIB}/mlflow/models/flavor_backend.pyo
 ${PYSITELIB}/mlflow/models/flavor_backend_registry.py
 ${PYSITELIB}/mlflow/models/flavor_backend_registry.pyc
 ${PYSITELIB}/mlflow/models/flavor_backend_registry.pyo
+${PYSITELIB}/mlflow/models/inference.py
+${PYSITELIB}/mlflow/models/inference.pyc
+${PYSITELIB}/mlflow/models/inference.pyo
 ${PYSITELIB}/mlflow/models/model.py
 ${PYSITELIB}/mlflow/models/model.pyc
 ${PYSITELIB}/mlflow/models/model.pyo
@@ -2611,7 +2614,7 @@ ${PYSITELIB}/mlflow/server/js/build/asset-manifest.json
 ${PYSITELIB}/mlflow/server/js/build/favicon.ico
 ${PYSITELIB}/mlflow/server/js/build/index.html
 ${PYSITELIB}/mlflow/server/js/build/lib/notebook-trace-renderer/index.html
-${PYSITELIB}/mlflow/server/js/build/lib/notebook-trace-renderer/js/ml-model-trace-renderer.c62f6f07012c0ed82508.js
+${PYSITELIB}/mlflow/server/js/build/lib/notebook-trace-renderer/js/ml-model-trace-renderer.64b44706d5f2fc2c7091.js
 ${PYSITELIB}/mlflow/server/js/build/manifest.json
 ${PYSITELIB}/mlflow/server/js/build/static/css/1376.dda5119a.chunk.css
 ${PYSITELIB}/mlflow/server/js/build/static/css/1587.7e812c98.chunk.css
@@ -2746,7 +2749,7 @@ ${PYSITELIB}/mlflow/server/js/build/static/js/4038.e629b11b.chunk.js
 ${PYSITELIB}/mlflow/server/js/build/static/js/4060.90dc2b07.chunk.js
 ${PYSITELIB}/mlflow/server/js/build/static/js/4089.704963d8.chunk.js
 ${PYSITELIB}/mlflow/server/js/build/static/js/4089.704963d8.chunk.js.LICENSE.txt
-${PYSITELIB}/mlflow/server/js/build/static/js/4181.9ef4a43e.chunk.js
+${PYSITELIB}/mlflow/server/js/build/static/js/4181.8141e4f6.chunk.js
 ${PYSITELIB}/mlflow/server/js/build/static/js/4201.8811e404.chunk.js
 ${PYSITELIB}/mlflow/server/js/build/static/js/4201.8811e404.chunk.js.LICENSE.txt
 ${PYSITELIB}/mlflow/server/js/build/static/js/4205.9e750e7b.chunk.js
@@ -2765,8 +2768,8 @@ ${PYSITELIB}/mlflow/server/js/build/static/js/4515.2c5665eb.chunk.js
 ${PYSITELIB}/mlflow/server/js/build/static/js/4534.7deec63f.chunk.js
 ${PYSITELIB}/mlflow/server/js/build/static/js/4565.c7b5271c.chunk.js
 ${PYSITELIB}/mlflow/server/js/build/static/js/4751.94bc6db7.chunk.js
-${PYSITELIB}/mlflow/server/js/build/static/js/4807.64ae6ca3.chunk.js
-${PYSITELIB}/mlflow/server/js/build/static/js/4807.64ae6ca3.chunk.js.LICENSE.txt
+${PYSITELIB}/mlflow/server/js/build/static/js/4807.67f0b760.chunk.js
+${PYSITELIB}/mlflow/server/js/build/static/js/4807.67f0b760.chunk.js.LICENSE.txt
 ${PYSITELIB}/mlflow/server/js/build/static/js/4818.84771aae.chunk.js
 ${PYSITELIB}/mlflow/server/js/build/static/js/4845.90a03b2c.chunk.js
 ${PYSITELIB}/mlflow/server/js/build/static/js/4845.90a03b2c.chunk.js.LICENSE.txt
@@ -2979,8 +2982,8 @@ ${PYSITELIB}/mlflow/server/js/build/static/js/9981.0433038f.chunk.js.LICENSE.txt
 ${PYSITELIB}/mlflow/server/js/build/static/js/9995.41842524.chunk.js
 ${PYSITELIB}/mlflow/server/js/build/static/js/9995.41842524.chunk.js.LICENSE.txt
 ${PYSITELIB}/mlflow/server/js/build/static/js/experimentPage.20d52159.chunk.js
-${PYSITELIB}/mlflow/server/js/build/static/js/main.00d66947.js
-${PYSITELIB}/mlflow/server/js/build/static/js/main.00d66947.js.LICENSE.txt
+${PYSITELIB}/mlflow/server/js/build/static/js/main.8eec6ed4.js
+${PYSITELIB}/mlflow/server/js/build/static/js/main.8eec6ed4.js.LICENSE.txt
 ${PYSITELIB}/mlflow/server/js/build/static/js/monaco-editor.worker.669bd6b3.js
 ${PYSITELIB}/mlflow/server/js/build/static/js/monaco-json.worker.b4f4ced3.js
 ${PYSITELIB}/mlflow/server/js/build/static/js/monaco-json.worker.b4f4ced3.js.LICENSE.txt
@@ -4321,6 +4324,9 @@ ${PYSITELIB}/mlflow/utils/environment.pyo
 ${PYSITELIB}/mlflow/utils/exception_utils.py
 ${PYSITELIB}/mlflow/utils/exception_utils.pyc
 ${PYSITELIB}/mlflow/utils/exception_utils.pyo
+${PYSITELIB}/mlflow/utils/fastapi_utils.py
+${PYSITELIB}/mlflow/utils/fastapi_utils.pyc
+${PYSITELIB}/mlflow/utils/fastapi_utils.pyo
 ${PYSITELIB}/mlflow/utils/file_utils.py
 ${PYSITELIB}/mlflow/utils/file_utils.pyc
 ${PYSITELIB}/mlflow/utils/file_utils.pyo
