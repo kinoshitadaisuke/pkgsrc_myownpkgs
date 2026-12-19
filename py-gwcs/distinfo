@@ -1,6 +1,6 @@
 $NetBSD: distinfo,v 1.3 2021/10/26 10:56:01 nia Exp $
 
-BLAKE2s (gwcs-1.0.3.tar.gz) = 8b91c5c4f495f898769153dde83a6619b86fac0a928fef60dc3a66d12d04aa18
-SHA512 (gwcs-1.0.3.tar.gz) = a62cb3d166e7a0d3cb2d21ae9ae44c3d9864200ccb5525d0d13044bfdafba103d4560e9b8e08edf4f17c59ee0a32f91b98be5c3984cc2b7da14e90b84de97b63
-Size (gwcs-1.0.3.tar.gz) = 353952 bytes
+BLAKE2s (gwcs-1.0.4.tar.gz) = b59ef60013582672098b49feb339f8db684414d09f08f135194a2c4bd41edd56
+SHA512 (gwcs-1.0.4.tar.gz) = 8f96d4400f4a2df1bedfc173cbd876a697cdf342572b448ceb9f84d852265e58d67b942a86345d006ef76d78dc2e83e71c32c59e1abec61b8669a100e0103131
+Size (gwcs-1.0.4.tar.gz) = 382810 bytes
 SHA1 (patch-pyproject.toml) = f62a87bb0bd429b3d9d9efd240d7c37d5405fb1e
