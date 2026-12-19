@@ -3,7 +3,10 @@ ${PYSITELIB}/docs/Makefile
 ${PYSITELIB}/docs/__init__.py
 ${PYSITELIB}/docs/__init__.pyc
 ${PYSITELIB}/docs/__init__.pyo
+${PYSITELIB}/docs/_static/custom.css
 ${PYSITELIB}/docs/_static/images/stsci_logo.png
+${PYSITELIB}/docs/_templates/autosummary/class.rst
+${PYSITELIB}/docs/_templates/autosummary/module.rst
 ${PYSITELIB}/docs/changes.rst
 ${PYSITELIB}/docs/conf.py
 ${PYSITELIB}/docs/conf.pyc
@@ -75,6 +78,9 @@ ${PYSITELIB}/gwcs/converters/wcs.pyo
 ${PYSITELIB}/gwcs/coordinate_frames/__init__.py
 ${PYSITELIB}/gwcs/coordinate_frames/__init__.pyc
 ${PYSITELIB}/gwcs/coordinate_frames/__init__.pyo
+${PYSITELIB}/gwcs/coordinate_frames/_axis.py
+${PYSITELIB}/gwcs/coordinate_frames/_axis.pyc
+${PYSITELIB}/gwcs/coordinate_frames/_axis.pyo
 ${PYSITELIB}/gwcs/coordinate_frames/_base.py
 ${PYSITELIB}/gwcs/coordinate_frames/_base.pyc
 ${PYSITELIB}/gwcs/coordinate_frames/_base.pyo
@@ -181,6 +187,9 @@ ${PYSITELIB}/gwcs/tests/test_wcs.pyo
 ${PYSITELIB}/gwcs/tests/utils.py
 ${PYSITELIB}/gwcs/tests/utils.pyc
 ${PYSITELIB}/gwcs/tests/utils.pyo
+${PYSITELIB}/gwcs/typing.py
+${PYSITELIB}/gwcs/typing.pyc
+${PYSITELIB}/gwcs/typing.pyo
 ${PYSITELIB}/gwcs/utils.py
 ${PYSITELIB}/gwcs/utils.pyc
 ${PYSITELIB}/gwcs/utils.pyo
