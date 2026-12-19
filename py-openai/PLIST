@@ -75,6 +75,9 @@ ${PYSITELIB}/openai/_response.pyo
 ${PYSITELIB}/openai/_responses_audio_buffer.py
 ${PYSITELIB}/openai/_responses_audio_buffer.pyc
 ${PYSITELIB}/openai/_responses_audio_buffer.pyo
+${PYSITELIB}/openai/_retry.py
+${PYSITELIB}/openai/_retry.pyc
+${PYSITELIB}/openai/_retry.pyo
 ${PYSITELIB}/openai/_send_queue.py
 ${PYSITELIB}/openai/_send_queue.pyc
 ${PYSITELIB}/openai/_send_queue.pyo
