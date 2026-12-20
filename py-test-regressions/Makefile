@@ -1,6 +1,6 @@
 # $NetBSD$
 
-DISTNAME=	pytest_regressions-2.11.0
+DISTNAME=	pytest_regressions-3.0.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/pytest_/test-/}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pytest-regressions/}
@@ -27,5 +27,6 @@ USE_LANGUAGES=	# none
 BUILDLINK_DEPENDS.py-numpy+=	build
 BUILDLINK_API_DEPENDS.py-numpy+=	${PYPKGPREFIX}-numpy>=0
 .include "../../math/py-numpy/buildlink3.mk"
-.include "../../lang/python/egg.mk"
+#.include "../../lang/python/egg.mk"
+.include "../../lang/python/wheel.mk"
 .include "../../mk/bsd.pkg.mk"
