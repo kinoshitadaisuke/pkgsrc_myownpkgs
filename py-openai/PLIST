@@ -3096,6 +3096,12 @@ ${PYSITELIB}/openai/types/beta/beta_response_text_delta_event.pyo
 ${PYSITELIB}/openai/types/beta/beta_response_text_done_event.py
 ${PYSITELIB}/openai/types/beta/beta_response_text_done_event.pyc
 ${PYSITELIB}/openai/types/beta/beta_response_text_done_event.pyo
+${PYSITELIB}/openai/types/beta/beta_response_tool_audio.py
+${PYSITELIB}/openai/types/beta/beta_response_tool_audio.pyc
+${PYSITELIB}/openai/types/beta/beta_response_tool_audio.pyo
+${PYSITELIB}/openai/types/beta/beta_response_tool_audio_param.py
+${PYSITELIB}/openai/types/beta/beta_response_tool_audio_param.pyc
+${PYSITELIB}/openai/types/beta/beta_response_tool_audio_param.pyo
 ${PYSITELIB}/openai/types/beta/beta_response_tool_search_call.py
 ${PYSITELIB}/openai/types/beta/beta_response_tool_search_call.pyc
 ${PYSITELIB}/openai/types/beta/beta_response_tool_search_call.pyo
@@ -3441,6 +3447,9 @@ ${PYSITELIB}/openai/types/beta/multi_agent_config.pyo
 ${PYSITELIB}/openai/types/beta/multi_agent_config_param.py
 ${PYSITELIB}/openai/types/beta/multi_agent_config_param.pyc
 ${PYSITELIB}/openai/types/beta/multi_agent_config_param.pyo
+${PYSITELIB}/openai/types/beta/multi_agent_config_param_param.py
+${PYSITELIB}/openai/types/beta/multi_agent_config_param_param.pyc
+${PYSITELIB}/openai/types/beta/multi_agent_config_param_param.pyo
 ${PYSITELIB}/openai/types/beta/output_text.py
 ${PYSITELIB}/openai/types/beta/output_text.pyc
 ${PYSITELIB}/openai/types/beta/output_text.pyo
@@ -6294,6 +6303,12 @@ ${PYSITELIB}/openai/types/responses/response_text_delta_event.pyo
 ${PYSITELIB}/openai/types/responses/response_text_done_event.py
 ${PYSITELIB}/openai/types/responses/response_text_done_event.pyc
 ${PYSITELIB}/openai/types/responses/response_text_done_event.pyo
+${PYSITELIB}/openai/types/responses/response_tool_audio.py
+${PYSITELIB}/openai/types/responses/response_tool_audio.pyc
+${PYSITELIB}/openai/types/responses/response_tool_audio.pyo
+${PYSITELIB}/openai/types/responses/response_tool_audio_param.py
+${PYSITELIB}/openai/types/responses/response_tool_audio_param.pyc
+${PYSITELIB}/openai/types/responses/response_tool_audio_param.pyo
 ${PYSITELIB}/openai/types/responses/response_tool_search_call.py
 ${PYSITELIB}/openai/types/responses/response_tool_search_call.pyc
 ${PYSITELIB}/openai/types/responses/response_tool_search_call.pyo
