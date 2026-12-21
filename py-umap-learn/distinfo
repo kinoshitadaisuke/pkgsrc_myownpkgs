@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (umap_learn-0.6.0.tar.gz) = 7a48593f6d910131108153fd90cd5cfbd83c2fd2981155d3607a6a12f98ca522
-SHA512 (umap_learn-0.6.0.tar.gz) = 05628f135e467c1c094e85d86cc9b2678de1ec7d2af1af60499df9fbef9134d46d75ef2e7ca943364403c927bae93b54e4963f9615bd3cd0dfa99a5105da101f
-Size (umap_learn-0.6.0.tar.gz) = 141068 bytes
+BLAKE2s (umap_learn-0.6.1.tar.gz) = d989cd50da6f2abe7e0c5e42569ad256ced26088c8fbe39187ffeb2918b13589
+SHA512 (umap_learn-0.6.1.tar.gz) = 7d07a99cc72409d2bf7ecc3e0f3cb9b207056e5dab5d3ab17519742ac860f5c4917d4fa57806a50005877ecd8de1e7c7ad3882bb2f3706e560403fda6a5f670f
+Size (umap_learn-0.6.1.tar.gz) = 200713 bytes
