@@ -661,6 +661,9 @@ ${PYSITELIB}/openai/resources/beta/agents/sessions/events.pyo
 ${PYSITELIB}/openai/resources/beta/agents/sessions/items.py
 ${PYSITELIB}/openai/resources/beta/agents/sessions/items.pyc
 ${PYSITELIB}/openai/resources/beta/agents/sessions/items.pyo
+${PYSITELIB}/openai/resources/beta/agents/sessions/outcome_evaluations.py
+${PYSITELIB}/openai/resources/beta/agents/sessions/outcome_evaluations.pyc
+${PYSITELIB}/openai/resources/beta/agents/sessions/outcome_evaluations.pyo
 ${PYSITELIB}/openai/resources/beta/agents/sessions/sessions.py
 ${PYSITELIB}/openai/resources/beta/agents/sessions/sessions.pyc
 ${PYSITELIB}/openai/resources/beta/agents/sessions/sessions.pyo
@@ -2190,6 +2193,12 @@ ${PYSITELIB}/openai/types/beta/agents/sessions/event_stream_params.pyo
 ${PYSITELIB}/openai/types/beta/agents/sessions/item_list_params.py
 ${PYSITELIB}/openai/types/beta/agents/sessions/item_list_params.pyc
 ${PYSITELIB}/openai/types/beta/agents/sessions/item_list_params.pyo
+${PYSITELIB}/openai/types/beta/agents/sessions/outcome_evaluation.py
+${PYSITELIB}/openai/types/beta/agents/sessions/outcome_evaluation.pyc
+${PYSITELIB}/openai/types/beta/agents/sessions/outcome_evaluation.pyo
+${PYSITELIB}/openai/types/beta/agents/sessions/outcome_evaluation_list_params.py
+${PYSITELIB}/openai/types/beta/agents/sessions/outcome_evaluation_list_params.pyc
+${PYSITELIB}/openai/types/beta/agents/sessions/outcome_evaluation_list_params.pyo
 ${PYSITELIB}/openai/types/beta/agents/sessions/session_artifact.py
 ${PYSITELIB}/openai/types/beta/agents/sessions/session_artifact.pyc
 ${PYSITELIB}/openai/types/beta/agents/sessions/session_artifact.pyo
