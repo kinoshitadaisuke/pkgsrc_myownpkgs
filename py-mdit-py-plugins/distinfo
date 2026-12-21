@@ -1,5 +1,5 @@
 $NetBSD$
 
-BLAKE2s (mdit_py_plugins-0.7.0.tar.gz) = 3192c3d07f1a2c2d460129d223a3ccda5841b6e28c9a7c293362b2eec80ba419
-SHA512 (mdit_py_plugins-0.7.0.tar.gz) = 34c395dfb553d3f44477de18694edcaccc74f5427218256f7b87278f3bb52eaf0d53a2a1bfee83b5325a768e7c216389c79c2305795c66c4310f4cfafca1ebe8
-Size (mdit_py_plugins-0.7.0.tar.gz) = 51268 bytes
+BLAKE2s (mdit_py_plugins-0.8.0.tar.gz) = 5b1a84d0e539332b8e0be073f8dd4e1246215e54f875b1351a01b6ddc2e1411b
+SHA512 (mdit_py_plugins-0.8.0.tar.gz) = 215a513686c29591eb93c2a4ac9e1101ce5e29da222874723e548c173d24d616e20bf4f35fa56798ba2b9100d35d89a54d3a85a5354098085644bbe2d3c2ee06
+Size (mdit_py_plugins-0.8.0.tar.gz) = 56997 bytes
