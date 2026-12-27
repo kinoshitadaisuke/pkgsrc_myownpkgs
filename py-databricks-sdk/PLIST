@@ -243,6 +243,9 @@ ${PYSITELIB}/databricks/sdk/service/iamv2.pyo
 ${PYSITELIB}/databricks/sdk/service/jobs.py
 ${PYSITELIB}/databricks/sdk/service/jobs.pyc
 ${PYSITELIB}/databricks/sdk/service/jobs.pyo
+${PYSITELIB}/databricks/sdk/service/knowledge.py
+${PYSITELIB}/databricks/sdk/service/knowledge.pyc
+${PYSITELIB}/databricks/sdk/service/knowledge.pyo
 ${PYSITELIB}/databricks/sdk/service/knowledgeassistants.py
 ${PYSITELIB}/databricks/sdk/service/knowledgeassistants.pyc
 ${PYSITELIB}/databricks/sdk/service/knowledgeassistants.pyo
