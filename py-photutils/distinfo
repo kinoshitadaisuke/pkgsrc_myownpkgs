@@ -1,5 +1,5 @@
 $NetBSD: distinfo,v 1.1 2020/12/19 14:56:04 mef Exp $
 
-BLAKE2s (photutils-3.1.1.tar.gz) = 334bddfc9edf3bc07329ab6f5520b8db15107e7f2a781c5e0a016902a4ffe914
-SHA512 (photutils-3.1.1.tar.gz) = 035f4cc1f5b29caad141226247fd4abeeaf9fb3cdbadba31578ae5a21584f59dd7429518364b8226dcc5b0bb42a7fcada71a9e286f013c19fe9c2d9b82e28691
-Size (photutils-3.1.1.tar.gz) = 1798634 bytes
+BLAKE2s (photutils-3.2.0.tar.gz) = 49aa0537b45bff0714965be77f5ffe07b963db7d323d21084c5d3bfb52a2ce67
+SHA512 (photutils-3.2.0.tar.gz) = 05199e82abb7b02f4e4debe7bb7ad50ad6053b17a4e11245b97ef3ee2e110d6a5bb22c0605046e43e942e0744ec222706293baffcc379da5567def54306b9726
+Size (photutils-3.2.0.tar.gz) = 2255430 bytes
